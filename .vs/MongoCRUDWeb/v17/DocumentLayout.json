@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|c:\\users\\hp\\source\\repos\\mongocrudweb\\mongocrudweb\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|solutionrelative:mongocrudweb\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|c:\\users\\hp\\source\\repos\\mongocrudweb\\mongocrudweb\\dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|solutionrelative:mongocrudweb\\dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|c:\\users\\hp\\source\\repos\\mongocrudweb\\mongocrudweb\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|solutionrelative:mongocrudweb\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|c:\\users\\hp\\source\\repos\\mongocrudweb\\mongocrudweb\\services\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|solutionrelative:mongocrudweb\\services\\mongodbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|c:\\users\\hp\\source\\repos\\mongocrudweb\\mongocrudweb\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|solutionrelative:mongocrudweb\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|c:\\users\\hp\\source\\repos\\mongocrudweb\\mongocrudweb\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|solutionrelative:mongocrudweb\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|c:\\users\\hp\\source\\repos\\mongocrudweb\\mongocrudweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|solutionrelative:mongocrudweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|c:\\users\\hp\\source\\repos\\mongocrudweb\\mongocrudweb\\mongocrudweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{22E646AC-CF7C-4AE3-AE73-4A2B309555B7}|MongoCRUDWeb\\MongoCRUDWeb.csproj|solutionrelative:mongocrudweb\\mongocrudweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "MongoCRUDWeb\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\Controllers\\UserController.cs*",
+              "RelativeToolTip": "MongoCRUDWeb\\Controllers\\UserController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:30:21.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\DTOs\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "MongoCRUDWeb\\DTOs\\CreateUserDto.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\DTOs\\CreateUserDto.cs",
+              "RelativeToolTip": "MongoCRUDWeb\\DTOs\\CreateUserDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T10:59:06.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\DTOs\\UpdateUserDto.cs",
+              "RelativeDocumentMoniker": "MongoCRUDWeb\\DTOs\\UpdateUserDto.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\DTOs\\UpdateUserDto.cs",
+              "RelativeToolTip": "MongoCRUDWeb\\DTOs\\UpdateUserDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T14:06:05.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MongoDBService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\Services\\MongoDBService.cs",
+              "RelativeDocumentMoniker": "MongoCRUDWeb\\Services\\MongoDBService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\Services\\MongoDBService.cs",
+              "RelativeToolTip": "MongoCRUDWeb\\Services\\MongoDBService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:06:55.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MongoCRUDWeb\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\Models\\User.cs",
+              "RelativeToolTip": "MongoCRUDWeb\\Models\\User.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAIwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:01:59.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\Models\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "MongoCRUDWeb\\Models\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\Models\\ApiResponse.cs",
+              "RelativeToolTip": "MongoCRUDWeb\\Models\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T10:30:44.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\Program.cs",
+              "RelativeDocumentMoniker": "MongoCRUDWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\Program.cs",
+              "RelativeToolTip": "MongoCRUDWeb\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:23:29.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MongoCRUDWeb.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\MongoCRUDWeb.csproj",
+              "RelativeDocumentMoniker": "MongoCRUDWeb\\MongoCRUDWeb.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\MongoCRUDWeb\\MongoCRUDWeb\\MongoCRUDWeb.csproj",
+              "RelativeToolTip": "MongoCRUDWeb\\MongoCRUDWeb.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-12T07:42:23.535Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

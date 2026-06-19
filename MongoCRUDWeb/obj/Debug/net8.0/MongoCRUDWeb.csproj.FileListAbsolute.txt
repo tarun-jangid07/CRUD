@@ -1,0 +1,81 @@
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\appsettings.json
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoCRUDWeb.staticwebassets.endpoints.json
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoCRUDWeb.exe
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoCRUDWeb.deps.json
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoCRUDWeb.runtimeconfig.json
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoCRUDWeb.dll
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoCRUDWeb.pdb
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\DnsClient.dll
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoDB.Bson.dll
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoDB.Driver.dll
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\SharpCompress.dll
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\Snappier.dll
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\ZstdSharp.dll
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.AssemblyInfo.cs
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\scopedcss\bundle\MongoCRUDWeb.styles.css
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRU.40C4F417.Up2Date
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.dll
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\refint\MongoCRUDWeb.dll
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.pdb
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.genruntimeconfig.cache
+C:\Users\HP\source\repos\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\ref\MongoCRUDWeb.dll
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\appsettings.Development.json
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\appsettings.json
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoCRUDWeb.staticwebassets.endpoints.json
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoCRUDWeb.exe
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoCRUDWeb.deps.json
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoCRUDWeb.runtimeconfig.json
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoCRUDWeb.dll
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoCRUDWeb.pdb
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\DnsClient.dll
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoDB.Bson.dll
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\MongoDB.Driver.dll
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\SharpCompress.dll
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\Snappier.dll
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\bin\Debug\net8.0\ZstdSharp.dll
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.csproj.AssemblyReference.cache
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.GeneratedMSBuildEditorConfig.editorconfig
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.AssemblyInfoInputs.cache
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.AssemblyInfo.cs
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.csproj.CoreCompileInputs.cache
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.MvcApplicationPartsAssemblyInfo.cs
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.MvcApplicationPartsAssemblyInfo.cache
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\scopedcss\bundle\MongoCRUDWeb.styles.css
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\staticwebassets.build.json
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\staticwebassets.development.json
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRU.40C4F417.Up2Date
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.dll
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\refint\MongoCRUDWeb.dll
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.pdb
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\MongoCRUDWeb.genruntimeconfig.cache
+D:\Full Stack\adminpanal\MongoCRUDWeb\MongoCRUDWeb\obj\Debug\net8.0\ref\MongoCRUDWeb.dll
